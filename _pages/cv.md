@@ -5,7 +5,7 @@ title: cv
 nav: true
 nav_order: 5
 cv_pdf: Curriculum_Vitae.pdf # you can also use external links here
-description: Here you can find the hihglights of my CV.
+description: Here you can find the highlights of my CV.
 toc:
   sidebar: left
 ---
