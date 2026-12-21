@@ -31,7 +31,7 @@
       "endDate": "2021-06"
     },
     {
-      "institution": "National Polytechnic Institute of Mexico (IPN",
+      "institution": "National Polytechnic Institute of Mexico (IPN)",
       "location": "Mexico City, Mexico",
       "area": "Major in Mathematics, minor in Physics",
       "studyType": "Bachelor's Degree",
@@ -39,14 +39,13 @@
       "endDate": "2019-06-01"
     }
   ],
-  "professional experience": [
+  "work": [
     {
-      "company": "Mitsubishi Electric Research Labs (MERL)",
+      "name": "Mitsubishi Electric Research Labs (MERL)",
       "position": "Research Intern",
-      "area": "Unceratinty quantification in scientific machine learning",
-      "startDate": "2023-05-09",
-      "endDate": "2023-08-09"
+      "summary": "Uncertainty quantification in scientific machine learning",
+      "startDate": "2024-05-09",
+      "endDate": "2024-08-09"
     }
   ]
-  
 }
